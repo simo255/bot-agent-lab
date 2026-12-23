@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dependencies": {
+    "muse-xkit": {
+      "type": "git",
+      "repo": "https://github.com/Jonnyhlkw/muse-xkit.git",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "commit": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+      "version": "3.0.1",
+      "license": "MIT",
+      "notes": "Runtime for the muse-xkit-avis skill. Fetched at the pinned commit by restore.py --with-muse-xkit."
+    },
+    "pstack": {
+      "type": "git_subdir",
+      "repo": "https://github.com/cursor/plugins.git",
+      "url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack",
+      "subdir": "pstack",
+      "commit": "792440e8a560a4a3f63748cdee70491ecd412982",
+      "version": "0.15.46",
+      "license": "MIT",
+      "skill_prefix": "pstack-",
+      "notes": "Published in the OpenBot Marketplace as skill 'pstack' (installs all 58 pstack-* skills with OpenBot adaptations). Externalized instead of vendored in skills_store/."
+    },
+    "openbot": {
+      "type": "git_subdir",
+      "repo": "https://github.com/openbot-hub/openbot.git",
+      "url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills",
+      "subdir": "resources/managed-skills",
+      "commit": "9811c894a85d37e4a6293115c29d2fddbc7e1e3a",
+      "version": "0.95.0",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "skill_prefix": "openbot-",
+      "notes": "Managed skills openbot-charts, openbot-data, openbot-site-hosting and openbot-skill-creator, maintained in the OpenBot repository. Linked instead of vendored in skills_store/."
+    }
+  }
+}

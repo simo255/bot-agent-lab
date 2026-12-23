@@ -1,0 +1,14 @@
+#!/bin/bash
+set -eu
+[[ $# == 2 ]] || exit 2
+case "$1" in
+ search) opts=(--count 8);;
+ read|comments|thread)
+ [[ "$2" =~ ^https://x\.com/[a-zA-Z0-9_]+/status/[0-9]+$ ]] || exit 2
+ opts=()
+ if [[ "$1" == comments ]]; then opts=(--count 10 --pages 1); fi;;
+ *) exit 2;;
+esac
+home=$(mktemp -d)
+trap 'rm -rf -- "$home"' EXIT
+env -i PATH=/usr/bin:/bin HOME="$home" XKIT_STATE="$home/state" XKIT_TOR_AUTOPROBE=0 XKIT_SEARXNG_AUTOSTART=0 timeout 75 /usr/bin/python3 -I /opt/muse-xkit/scripts/xkit.py "$1" --json "${opts[@]}" -- "$2"

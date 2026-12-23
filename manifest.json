@@ -1,0 +1,1523 @@
+{
+  "schema_version": 1,
+  "notes": {
+    "muse_xkit_revision": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+    "muse_xkit_version": "3.0.1",
+    "dependencies": "Python >= 3.9 (stdlib only, no pip packages required)"
+  },
+  "bots": {
+    "loupe": {
+      "name": "Loupe",
+      "skill_count": 5,
+      "skills": [
+        {
+          "name": "muse-xkit-avis",
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "gemmy": {
+      "name": "Gemmy",
+      "skill_count": 4,
+      "skills": [
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "shellsmith": {
+      "name": "Shellsmith",
+      "skill_count": 4,
+      "skills": [
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "flyhunter": {
+      "name": "FlyHunter",
+      "skill_count": 6,
+      "skills": [
+        {
+          "name": "muse-xkit-avis",
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        },
+        {
+          "name": "recherche-vols-wondel",
+          "sha256": "792cbbcc8213e1798905f8249f89267ff68283c7aee103efcec4d6a2d4948c29",
+          "store_key": "792cbbcc8213e179",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        }
+      ]
+    },
+    "shopper": {
+      "name": "Shopper",
+      "skill_count": 5,
+      "skills": [
+        {
+          "name": "muse-xkit-avis",
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "jobfather": {
+      "name": "JobFather",
+      "skill_count": 4,
+      "skills": [
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "dr-eggbot-v2": {
+      "name": "dr eggbot v2",
+      "skill_count": 68,
+      "skills": [
+        {
+          "name": "agent-chat-healthcheck",
+          "sha256": "ec8c1b7aac15c9cbb40b34fa4274a561083ff368ab009e0457d25db1b4bd9a4f",
+          "store_key": "ec8c1b7aac15c9cb",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "agent-designer",
+          "sha256": "ce93413615c0f6e855945d29f579a19e6b1028669d0d8b702515459c2bc5b78e",
+          "store_key": "ce93413615c0f6e8",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "eggbot-getting-started",
+          "sha256": "af5f13373539883c58765bb19843d113cce0d878c28030515f66d8cd4f8beb25",
+          "store_key": "af5f13373539883c",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        },
+        {
+          "name": "pstack",
+          "sha256": "7bc4e684f98d923db11292c5d28d7e8e989c2072d70d2f6520bdf7c682e3dc64",
+          "files": [
+            "LICENSE",
+            "NOTICE.md",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack"
+        },
+        {
+          "name": "pstack-architect",
+          "sha256": "7a30aa66fb8d4fec26fdad03ee6e53f88c5b5079f3459a35ee97dd74e4df0cd6",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/architect"
+        },
+        {
+          "name": "pstack-arena",
+          "sha256": "81ac22ba88c8822fb0d1533737d858fe86df1340b7f272f746a33e0cd0f658fa",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/arena"
+        },
+        {
+          "name": "pstack-automate-me",
+          "sha256": "4e171da38fe28bdf5a7b0ba82ccbd065f44d3909f30b5f4817ba564ac9c545df",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/automate-me"
+        },
+        {
+          "name": "pstack-benchmark-checklist",
+          "sha256": "33df493de1789cbd34f7248bc506ea0a852d93e4da6733a4550211383ab5db89",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/benchmark-checklist"
+        },
+        {
+          "name": "pstack-blast-radius",
+          "sha256": "b7b355f2561b7dfa7fc7d9bd90eef74f1dd89a2535f126447e7a00f014dfffb7",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/blast-radius"
+        },
+        {
+          "name": "pstack-bro",
+          "sha256": "76bbcdd450e36d2dca7628a2d972095be31af24a6e32e33fe70f644baf2d08b8",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/bro"
+        },
+        {
+          "name": "pstack-correct",
+          "sha256": "b730793beaf4ebf73f8c637fbd1e405728ff676411712792bae5f8660427d49b",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/correct"
+        },
+        {
+          "name": "pstack-create-formal-verification-skill",
+          "sha256": "2c86cbdedb0bb572b25aac9c2726266ef201541fc12c3f402499dce5e81fc88d",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/create-formal-verification-skill"
+        },
+        {
+          "name": "pstack-create-verification-skill",
+          "sha256": "e6132f23ade38b746a8bd2a822c17fd369860608fff6f14ee737e737478b2723",
+          "files": [
+            "SKILL.md",
+            "references/feature-map-example/README.md",
+            "references/feature-map-example/create-note.md",
+            "references/feature-map-example/search.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/create-verification-skill"
+        },
+        {
+          "name": "pstack-figure-it-out",
+          "sha256": "96c00b486008c190666b037916dcd48e6b5171aad4158736f9e50d2f4a326855",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/figure-it-out"
+        },
+        {
+          "name": "pstack-how",
+          "sha256": "628d28e033b4a309be2725ca093127ea138233f3ca20b7d034e5e245870e1307",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/how"
+        },
+        {
+          "name": "pstack-in-your-own-words",
+          "sha256": "6f5f9e68982805e6e8d7cca66203366de0f4c18e1af3848f0e70ac8bc4f9c706",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/in-your-own-words"
+        },
+        {
+          "name": "pstack-interrogate",
+          "sha256": "4d00c4883ec067d027b83e08fd87552f31c4a551821ba04dcaad8a73c6b911aa",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/interrogate"
+        },
+        {
+          "name": "pstack-ketchup",
+          "sha256": "d22dd490e5c6b66b6c0b456cfa6bd9b5b4d68da7fac08523b3bb3b1b30227c5e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/ketchup"
+        },
+        {
+          "name": "pstack-ketchup-video",
+          "sha256": "b7e8c5c4b2734aae9d6833416226ad79018026a29751f5fa244f4e512a58f504",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/ketchup-video"
+        },
+        {
+          "name": "pstack-maintain-formal-verification-skill",
+          "sha256": "0c3b94b8f104f0778eb22ef545dca9dcc1de159c810446ecd18130223bf308df",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/maintain-formal-verification-skill"
+        },
+        {
+          "name": "pstack-maintain-verification-skill",
+          "sha256": "5a4d99769fdf96c934f82732b8cf43664915999236c8b734a54fac10680ee9ce",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/maintain-verification-skill"
+        },
+        {
+          "name": "pstack-make-bot-ui",
+          "sha256": "7d291a46c026be3a164fb408fab3c1fb0fc9f02a8b16794c08de9ed74c91af5c",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/make-bot-ui"
+        },
+        {
+          "name": "pstack-no-comments",
+          "sha256": "02841d2014e8591ad8ba7ae38fade78014c3b95791a39083167084cd03ec2f8d",
+          "files": [
+            "SKILL.md",
+            "agents/comment-sicko.md",
+            "agents/poteto-agent.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/no-comments"
+        },
+        {
+          "name": "pstack-poteto-help",
+          "sha256": "dc6e3db2b977776d68bb99013b530023976c41f44fbf1dedcec729b52818cdb8",
+          "files": [
+            "SKILL.md",
+            "agents/comment-sicko.md",
+            "agents/poteto-agent.md",
+            "references/prompting.md",
+            "references/recipes.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/poteto-help"
+        },
+        {
+          "name": "pstack-poteto-mode",
+          "sha256": "63c9ef44139dade546f83ce34c1a3a71aebbe099749953aa4ae44fe49b272efe",
+          "files": [
+            "SKILL.md",
+            "agents/comment-sicko.md",
+            "agents/poteto-agent.md",
+            "playbooks/authoring-a-skill.md",
+            "playbooks/autonomous-run.md",
+            "playbooks/autopilot-full.md",
+            "playbooks/autopilot-stack.md",
+            "playbooks/babysit.md",
+            "playbooks/bug-fix.md",
+            "playbooks/eval.md",
+            "playbooks/feature.md",
+            "playbooks/hillclimb.md",
+            "playbooks/investigation.md",
+            "playbooks/multi-phase-plan.md",
+            "playbooks/opening-a-pr.md",
+            "playbooks/pause-safely.md",
+            "playbooks/perf-issue.md",
+            "playbooks/prototype.md",
+            "playbooks/refactoring.md",
+            "playbooks/runtime-forensics.md",
+            "playbooks/session-pickup.md",
+            "playbooks/shipping.md",
+            "playbooks/trace-forensics.md",
+            "playbooks/visual-parity.md",
+            "playbooks/worktree-cleanup.md",
+            "references/bugbot-triage.md",
+            "scripts/bootstrap.ts",
+            "scripts/bun.lock",
+            "scripts/package.json",
+            "scripts/watch-pr/cli.test.ts",
+            "scripts/watch-pr/cli.ts",
+            "scripts/watch-pr/fakes.test-helper.ts",
+            "scripts/watch-pr/github.test.ts",
+            "scripts/watch-pr/github.ts",
+            "scripts/watch-pr/policy.test.ts",
+            "scripts/watch-pr/policy.ts",
+            "scripts/watch-pr/render.ts",
+            "scripts/watch-pr/tsconfig.json",
+            "scripts/watch-pr/types.compile.ts",
+            "scripts/watch-pr/types.ts",
+            "scripts/watch-pr/watch-pr",
+            "scripts/worktree-audit.sh",
+            "worker.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/poteto-mode"
+        },
+        {
+          "name": "pstack-principle-attack-the-premise",
+          "sha256": "e44dce5cc590b585ff4445cbada6c35c6a37a29ee40ae4ff2f65fb14ca997e04",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-attack-the-premise"
+        },
+        {
+          "name": "pstack-principle-boundary-discipline",
+          "sha256": "a4ee04ff4ab7241953bf17b8b4070e6ed24500c8afdd1f42579c4f93e7ec2f69",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-boundary-discipline"
+        },
+        {
+          "name": "pstack-principle-build-the-lever",
+          "sha256": "9cdfa1ee3d43e7f74a0c432782e91aa919412c7afa3a08cc9dd6db589b242802",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-build-the-lever"
+        },
+        {
+          "name": "pstack-principle-encode-lessons-in-structure",
+          "sha256": "ad93d995a0e4627621bb3aee7f2e82f0a2f857f48eaba8d815f0d618f6a38848",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-encode-lessons-in-structure"
+        },
+        {
+          "name": "pstack-principle-exhaust-the-design-space",
+          "sha256": "68a6308c95f77b3a0d8b73d86e7f14c7d4e13b7dacd6db73a40616104d26b7c6",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-exhaust-the-design-space"
+        },
+        {
+          "name": "pstack-principle-experience-first",
+          "sha256": "01104410901bc4b7b42030b0bc308387e2fc5dc869154ee27b582111cc82e853",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-experience-first"
+        },
+        {
+          "name": "pstack-principle-explain-the-number",
+          "sha256": "9f3c01919318ffe31b87872e39ec7d21fbc66923d4f60fb518e43f5d768e1690",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-explain-the-number"
+        },
+        {
+          "name": "pstack-principle-fix-root-causes",
+          "sha256": "f9476050efdc53e188352367fb8a865bf493d09aa893535150cb8cde98228d3a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-fix-root-causes"
+        },
+        {
+          "name": "pstack-principle-foundational-thinking",
+          "sha256": "3645cb85e26f61af589542223ca015f651d38e62141ab433d918e25ef8b5bafc",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-foundational-thinking"
+        },
+        {
+          "name": "pstack-principle-guard-the-context-window",
+          "sha256": "25292726cad34f3633a2013b8be6bf85dce8d8eda2feab0b50b27ff54aba54ef",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-guard-the-context-window"
+        },
+        {
+          "name": "pstack-principle-laziness-protocol",
+          "sha256": "b67df9fa88657ca9fe75f34b4f8b6ba39021a2233eb68afdda64c14f374f6584",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-laziness-protocol"
+        },
+        {
+          "name": "pstack-principle-make-operations-idempotent",
+          "sha256": "90c76842340695d1fdd099a33e7f7d502322db548db77dd636f5880ece34c501",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-make-operations-idempotent"
+        },
+        {
+          "name": "pstack-principle-migrate-callers-then-delete-legacy-apis",
+          "sha256": "f068883bd7e04f15ab6a88bf630660d6f81b8323ad227c5848d02c42b3333991",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-migrate-callers-then-delete-legacy-apis"
+        },
+        {
+          "name": "pstack-principle-minimize-reader-load",
+          "sha256": "b479391999038eb812c7926fa59b2fb15f1cc62c139cb0a850c20445ddc92326",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-minimize-reader-load"
+        },
+        {
+          "name": "pstack-principle-model-the-domain",
+          "sha256": "bad5c04ee094747775487698b8094e9bb25d73f5dc5fc5432a638845837a1e63",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-model-the-domain"
+        },
+        {
+          "name": "pstack-principle-never-block-on-the-human",
+          "sha256": "f025b8b38eca3454dda6b62bf3461ba1e5dc8190dcd4c94fe21da06a5b187721",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-never-block-on-the-human"
+        },
+        {
+          "name": "pstack-principle-outcome-oriented-execution",
+          "sha256": "e8666931f2fcbdc424cdd34baf9709d9e1ba353d966e13db72f8e1df36d8e4ff",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-outcome-oriented-execution"
+        },
+        {
+          "name": "pstack-principle-prove-it-works",
+          "sha256": "8d9d48d4fc82a334ee92fa792cdfb2a7fb2026fbede75a884f5e492345cbd512",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-prove-it-works"
+        },
+        {
+          "name": "pstack-principle-redesign-from-first-principles",
+          "sha256": "1123a8ccd1f24eb25ec5f631a21c5fc86bb0cabfd158becdb478d1dc7321197b",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-redesign-from-first-principles"
+        },
+        {
+          "name": "pstack-principle-separate-before-serializing-shared-state",
+          "sha256": "83fff67be96ea2e634796c1d8e234dbabc1c04d54b25202ecb8bb8d0271c70ac",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-separate-before-serializing-shared-state"
+        },
+        {
+          "name": "pstack-principle-sequence-verifiable-units",
+          "sha256": "a8376d1340b68bf0d7478d8466016423384452b95d27bb26b5c11fe202126ebb",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-sequence-verifiable-units"
+        },
+        {
+          "name": "pstack-principle-subtract-before-you-add",
+          "sha256": "9f676f5fc24e39ff6c3060b13092be5ab6f1de09764b9da5ef835527a3a80433",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-subtract-before-you-add"
+        },
+        {
+          "name": "pstack-principle-test-behavior-not-implementation",
+          "sha256": "d7acabdf0ece294ea0e2104e9318e17d92af68a6f212bf477b8aabc93e6065c5",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-test-behavior-not-implementation"
+        },
+        {
+          "name": "pstack-principle-type-system-discipline",
+          "sha256": "86581ddcbad97e53886553b155c3ce34dc18e62e5666aef759d7e630a7c4388c",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/principle-type-system-discipline"
+        },
+        {
+          "name": "pstack-recall",
+          "sha256": "6df7a216d9b1a8237e17a44844108ec6b37fc122278a17bb270327a851a73cf4",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/recall"
+        },
+        {
+          "name": "pstack-reflect",
+          "sha256": "b7232e2c0971ab7db4782ca8de2aaedfa4bde4d51606a306383a3a28d4e2bdfb",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/reflect"
+        },
+        {
+          "name": "pstack-setup-pstack",
+          "sha256": "8f4999d5329bb900ed08b186b327d3bd29e5329553df4fe09367f37c5d4dd6ea",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/setup-pstack"
+        },
+        {
+          "name": "pstack-sharpen",
+          "sha256": "cd7fe4d083fe76635589775b750a3543d74fe3030b2150c461256444aa9b5321",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/sharpen"
+        },
+        {
+          "name": "pstack-show-me-your-work",
+          "sha256": "2fabf8dbbe48d2fca74e0bad58c25fcda3c0b714d8123218d436d71267a4bdc0",
+          "files": [
+            "SKILL.md",
+            "references/decision-log-template.tsv",
+            "scripts/log.sh"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/show-me-your-work"
+        },
+        {
+          "name": "pstack-statechart",
+          "sha256": "cc8e0875c9b72ec1f3c0e228e7b6134aa22da4a4645ca3f9d402242eaa94e4b1",
+          "files": [
+            "SKILL.md",
+            "references/render.md",
+            "scripts/backends/cfg.ts",
+            "scripts/backends/mermaid.ts",
+            "scripts/backends/plain-text.ts",
+            "scripts/backends/report.ts",
+            "scripts/frontends/config.ts",
+            "scripts/frontends/dot.ts",
+            "scripts/frontends/marks.ts",
+            "scripts/frontends/messages.ts",
+            "scripts/frontends/spec.ts",
+            "scripts/frontends/trace.ts",
+            "scripts/frontends/value.ts",
+            "scripts/frontends/verdict.ts",
+            "scripts/frontends/view.ts",
+            "scripts/ir.ts",
+            "scripts/janitor.ts",
+            "scripts/kill.ts",
+            "scripts/package.json",
+            "scripts/passes/annotate.ts",
+            "scripts/passes/label.ts",
+            "scripts/passes/lift.ts",
+            "scripts/passes/loop-check.ts",
+            "scripts/passes/paths.ts",
+            "scripts/passes/reach.ts",
+            "scripts/passes/region-check.ts",
+            "scripts/passes/regions.ts",
+            "scripts/pipeline.ts",
+            "scripts/run.ts",
+            "scripts/statechart",
+            "scripts/statechart.ts",
+            "scripts/tsconfig.json",
+            "scripts/worker.ts"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/statechart"
+        },
+        {
+          "name": "pstack-swarm",
+          "sha256": "0e3c7ee084f723c14fa141d8f0d717081d25a85efa80af0e6a2a9659c0976f78",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/swarm"
+        },
+        {
+          "name": "pstack-tdd",
+          "sha256": "bea0dce2412ec1dd033e798eae1ee88c1778a3be2a642ebd9bcb25016a9f75af",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/tdd"
+        },
+        {
+          "name": "pstack-teach",
+          "sha256": "331a366bd913732f1fb314d3f30f552e99270b9f6f6e8a0db5e8b752d5f2b209",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/teach"
+        },
+        {
+          "name": "pstack-technical-writing",
+          "sha256": "9e91e64aa0e697808aa21394485ca70fddf43453cf6f95960b78ffc7871126ac",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/technical-writing"
+        },
+        {
+          "name": "pstack-typescript-best-practices",
+          "sha256": "d642e5facc948416be5d7affbe6a24314191af3ac3736c7e8fd26ae04ab58bf1",
+          "files": [
+            "SKILL.md",
+            "references/patterns.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/typescript-best-practices"
+        },
+        {
+          "name": "pstack-unslop",
+          "sha256": "6bc82310453e1830fde37be6ff011d9d749569d3efe0d1c5e7ecb8347652a011",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/unslop"
+        },
+        {
+          "name": "pstack-why",
+          "sha256": "f3e37e1a3d7e82661cf1ca68d4083f7ff43cfc4c23389614d4a2ade99cf9c243",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "pstack",
+          "upstream_url": "https://github.com/cursor/plugins/tree/792440e8a560a4a3f63748cdee70491ecd412982/pstack/skills/why"
+        },
+        {
+          "name": "routine-healthcheck",
+          "sha256": "5723e40c8ff98682ec7eb74f9bd5dad9dab9bbce714aa64306c589d5d755250c",
+          "store_key": "5723e40c8ff98682",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "working-with-teammate-agents",
+          "sha256": "6226d545a0a5fb0d334d1f2246b5bb32c75dfa54a091d26bb284b65ba19eb0fb",
+          "store_key": "6226d545a0a5fb0d",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "muse-xkit-avis",
+          "enabled": false,
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "source": "local"
+        }
+      ]
+    },
+    "research-desk": {
+      "name": "Research Desk",
+      "skill_count": 7,
+      "skills": [
+        {
+          "name": "competitor-comparison",
+          "sha256": "0264dbad3147fd879b4696701c3f8be9bc08d2b30ba34254df0fad569a2d24c7",
+          "store_key": "0264dbad3147fd87",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "evidence-brief",
+          "sha256": "ce924dc88f48b50606ad32f402921b2d06205b4b798b96af372094b89d5b8e97",
+          "store_key": "ce924dc88f48b506",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "muse-xkit-avis",
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "x": {
+      "name": "X",
+      "skill_count": 5,
+      "skills": [
+        {
+          "name": "evidence-brief",
+          "sha256": "75508ed660d5ce49c300ba270d313a0675003018cad370b9af485b9d9208397e",
+          "store_key": "75508ed660d5ce49",
+          "files": [
+            "LICENSE.txt",
+            "NOTICE.txt",
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "meta": {
+      "name": "Meta",
+      "skill_count": 4,
+      "skills": [
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "dotdot": {
+      "name": "Dotdot",
+      "skill_count": 4,
+      "skills": [
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    },
+    "master": {
+      "name": "Master",
+      "skill_count": 5,
+      "skills": [
+        {
+          "name": "muse-xkit-avis",
+          "sha256": "941bca2fe48ea915935915f6f8127045dc0fe78164240475a56d9339377b4f1f",
+          "store_key": "941bca2fe48ea915",
+          "files": [
+            "SKILL.md",
+            "scripts/avis"
+          ],
+          "enabled": true,
+          "source": "local"
+        },
+        {
+          "name": "openbot-charts",
+          "sha256": "d562c8c0363e12c575c122c7222f91fcb35626431ff1ed13cec6f2a66605eb8a",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-charts"
+        },
+        {
+          "name": "openbot-data",
+          "sha256": "71dd9bae2dc0d9e09eb630c74ab51a3ef722ef1480ac2f18ae8a59f017cd924e",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-data"
+        },
+        {
+          "name": "openbot-site-hosting",
+          "sha256": "973d128819674771832c6872e910dd4b56ac0d3c97c3755dcff4d8af79a617b3",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-site-hosting"
+        },
+        {
+          "name": "openbot-skill-creator",
+          "sha256": "60db5b8144df410ae3d1f7b8672f6e1e883125b7a73c1ac5a60b7226442a34fe",
+          "files": [
+            "SKILL.md"
+          ],
+          "enabled": true,
+          "source": "external",
+          "external_ref": "openbot",
+          "upstream_url": "https://github.com/openbot-hub/openbot/tree/9811c894a85d37e4a6293115c29d2fddbc7e1e3a/resources/managed-skills/openbot-skill-creator"
+        }
+      ]
+    }
+  },
+  "skills_store_count": 10,
+  "total_skill_refs": 121,
+  "external_deps_file": "external.json",
+  "external_skill_refs": 107
+}
